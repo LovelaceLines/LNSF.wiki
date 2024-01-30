@@ -1,0 +1,1 @@
+Essencialmente um sistema de hospedagem para pacientes e seus acompanhantes, incluindo diversos tipos de cadastros e emissão de relatórios. Desenvolvido em .Net e React.
